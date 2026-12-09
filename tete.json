@@ -1,0 +1,14 @@
+[
+ {"id": 201, "full_name": " aziza rahimova ", "role": "developer", "salary": 1400,
+ "skills": ["Python", "SQL", "Python"], "is_active": true},
+ {"id": 202, "full_name": "BEKZOD ABDULLAYEV", "role": "developer", "salary": 950,
+ "skills": ["JavaScript", "React"], "is_active": true},
+ {"id": 203, "full_name": " sevara nazarova", "role": "designer", "salary": 1200,
+ "skills": ["Figma", "UI/UX", "Figma"], "is_active": true},
+ {"id": 204, "full_name": "otabek yusupov ", "role": "developer", "salary": 1800,
+ "skills": ["Python", "Docker", "SQL"], "is_active": true},
+ {"id": 205, "full_name": "lola ergasheva", "role": "developer", "salary": 1600,
+ "skills": ["Python", "FastAPI"], "is_active": false},
+ {"id": 206, "full_name": " DAVRON qodirov ", "role": "designer", "salary": 1000,
+ "skills": ["Figma", "Photoshop"], "is_active": true}
+]

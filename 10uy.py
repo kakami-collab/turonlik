@@ -32,12 +32,12 @@ def majority_element(nums: list) -> int:
 # # Output: -1
 
 
-def search_by_genre(cinema: dict, genre: str) -> list:
-    lst=[]
-    for film in cinema:
-        if film["genre"]==genre:
-            lst.append(film["title"])
-    return lst        
+# def search_by_genre(cinema: dict, genre: str) -> list:
+#     lst=[]
+#     for film in cinema:
+#         if film["genre"]==genre:
+#             lst.append(film["title"])
+#     return lst        
 # Test ma’lumotlari:
 # cinema = [
 #     {"title": "Avatar", "genre": "Fantastika", "price": 40000},
@@ -70,9 +70,46 @@ def search_by_genre(cinema: dict, genre: str) -> list:
 
 
 def merge_unique_ids(active_users: list, new_users: list) -> list:
-		lst=[]
-        for id in active_users:
-             if id not in lst
-active_users = ['U1001', 'U1002', 'U1003', 'U1004', 'U1001'] 
+    natija = []
+
+    for i in active_users + new_users:
+        if i not in natija:
+            natija.append(i)
+
+    return natija
+
+active_users = ['U1001', 'U1002', 'U1003', 'U1004', 'U1001']
+
 new_users = ['U1003', 'U1005', 'U1006', 'U1002', 'U1007']
-print(merge_unique_ids(active_users,new_users))
+print(merge_unique_ids(active_users, new_users))
+# def sorted_by_price(products: list) -> list:
+	  
+#        products.sort(key= lambda x: int(x[1]) ,reverse=-1)
+#        return products
+        
+# products = [
+#     ('Olma', '12000', '50'),
+#     ('Banan', '8000', '100'),
+#     ('Gilos', '15000', '70'),
+#     ('Apelsin', '9000', '80'),
+#     ('Anor', '30000', '20'),
+#     ('Uzum', '20000', '40'),
+#     ('Tarvuz', '25000', '15'),
+#     ('Shaftoli', '18000', '60'),
+#     ('Qovun', '40000', '25'),
+#     ('Qulupnay', '35000', '10')
+# ]
+# print(sorted_by_price(products))
+
+
+# def are_numbers_ascending(text: str) -> bool:
+#      new=[int(i) for i in text.split() if i.isdigit() ]
+#      if sorted(new)==new:
+#          print(sorted(new))
+#          return True
+#      else:
+#          print(sorted(new))
+#          return False 
+     
+# a=input(">>> ")
+# print(are_numbers_ascending(a))
